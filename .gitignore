@@ -1,0 +1,16 @@
+# Audio de los episodios y resultados: no se suben al repositorio
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*_edicion/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claves y tokens (p. ej. el de Hugging Face)
+.env
